@@ -1,0 +1,49 @@
+<html>
+<head>
+  <style>
+  body{
+  background-color:pink;
+  display:flex;
+  height:100vh;
+  justify-content:center;
+  align-items:center;
+  }
+  form{
+  background-color:white;
+  padding: 20px 40px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+  dispay:flex;
+  flex-direction:column;
+  align-items: flex-start；
+  }
+  input,textarea,button{
+  margin: 8px 0;
+  }
+  </style>
+</head>
+<body>
+  <form name="myForm" id="myForm" method="get" action="userReg.do">
+    用户名：<input type="text" value="" size="50" maxlength="5"/>
+    <br/>
+    密&emsp;码：<input type="password"/>
+    <br/>
+    隐藏文本框:  <input type="hidden"/>
+    <br/>
+    <button type="button">这是普通按钮</button>
+    <br/>
+    <button type="submit">这是提交按钮</button>
+    <br/>
+    <input type="button" value="这是普通按钮"/>
+    <br/>
+    <input type="submit" value="这是提交按钮"/>
+    <br/>
+    文件上传:  <input type="file"></input>
+    <br/>
+    自我介绍:  <textarea style="width:500px;height:300px"></textarea>
+   <br/>
+    <input type="button" value="1">2</input>
+    <input type=password></input>
+  </form>
+</body>
+</html>
